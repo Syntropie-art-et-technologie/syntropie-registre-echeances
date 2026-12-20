@@ -1,0 +1,13 @@
+id,source,echeance,critique,statut,intitule
+O001,conv-2027-001-location-salle.txt,2027-01-31,oui,confirme,Article 4 — Le loyer annuel est payable au plus tard le 31 janvier 2027
+O002,conv-2027-001-location-salle.txt,2027-03-31,oui,en_attente,Article 7 — La présente convention peut être résiliée par chacune des parties avec un préavis écrit envoyé au plus tard le 31 mars 2027
+O003,conv-2027-001-location-salle.txt,2027-01-15,non,en_attente,Article 9 — L'attestation d'assurance des locaux doit être transmise avant le 15 janvier 2027
+O004,conv-2027-002-subvention-region.txt,2027-02-28,oui,a_confirmer,"Article 5 — Le rapport d'activité final doit être transmis au plus tard le 28 février 2027, accompagné du bilan financier certifié"
+O005,conv-2027-002-subvention-region.txt,2027-04-30,oui,en_attente,"Article 6 — Le solde de la subvention sera versé après réception du rapport final et des justificatifs de dépenses, au plus tard le 30 avril…"
+O006,conv-2027-002-subvention-region.txt,2027-12-31,non,en_attente,Article 8 — La convention prend fin le 31 décembre 2027
+O007,conv-2027-003-maintenance-ascenseur.txt,2027-01-20,non,en_attente,Article 3 — La visite de contrôle annuelle aura lieu au plus tard le 20 janvier 2027
+O008,conv-2027-003-maintenance-ascenseur.txt,2027-06-30,non,en_attente,Article 5 — Le contrat est renouvelable par tacite reconduction ; la partie qui souhaite y mettre fin notifie sa décision au plus tard le 30…
+O009,conv-2027-004-residence-artiste.txt,2027-02-01,non,en_attente,Article 2 — La résidence se déroule du 1er février 2027 au 30 avril 2027
+O010,conv-2027-004-residence-artiste.txt,2027-04-30,non,en_attente,Article 2 — La résidence se déroule du 1er février 2027 au 30 avril 2027
+O011,conv-2027-004-residence-artiste.txt,2027-02-10,oui,en_attente,Article 6 — Le versement de la bourse de résidence intervient au plus tard le 10 février 2027
+O012,conv-2027-004-residence-artiste.txt,2027-04-24,non,en_attente,Article 9 — Une restitution publique est organisée le 24 avril 2027

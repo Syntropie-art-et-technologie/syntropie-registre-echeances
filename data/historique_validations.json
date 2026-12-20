@@ -1,0 +1,17 @@
+[
+  {
+    "obligation_id": "O001",
+    "personne": "Hélène Roux (démo)",
+    "date_validation": "2027-01-12"
+  },
+  {
+    "obligation_id": "O001",
+    "personne": "Marc Aubry (démo)",
+    "date_validation": "2027-01-13"
+  },
+  {
+    "obligation_id": "O004",
+    "personne": "Hélène Roux (démo)",
+    "date_validation": "2027-01-12"
+  }
+]
